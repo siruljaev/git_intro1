@@ -1,2 +1,2 @@
-git# Как пользоваться Gitgyhg6hhyhyhgi2
+git# Как пол
 - [Как сделать новый коммит](./commmit_help.md)
